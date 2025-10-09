@@ -27,9 +27,9 @@ public class BusDemo {
                         System.out.println("Sorry... Bus is full . Try another bus or date");
                     }
                 }
+        }
 
             scanner.close();
-        }
 
         }
         catch(Exception e)
@@ -38,3 +38,4 @@ public class BusDemo {
         }
     }
 }
+
